@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="法院查询">
+<meta name="theme-color" content="#0e2a47">
+<title>法院公开信息查询</title>
+<style>
+:root{--bg:#f2f4f7;--card:#fff;--ink:#15202b;--dim:#7b8592;--pri:#1668dc}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+header{background:linear-gradient(160deg,#0e2a47,#1b4a78);color:#fff;padding:20px 16px 18px;
+  padding-top:calc(20px + env(safe-area-inset-top))}
+header h1{margin:0;font-size:19px;letter-spacing:.5px}
+header .sub{font-size:12.5px;opacity:.78;margin-top:5px}
+main{padding:14px 12px 0}
+a.entry{display:block;background:var(--card);border-radius:14px;padding:18px 16px;margin-bottom:12px;
+  text-decoration:none;color:var(--ink);box-shadow:0 1px 3px rgba(16,24,40,.07);
+  border-left:4px solid var(--pri)}
+a.entry:active{background:#f7faff}
+a.entry .t{font-size:17px;font-weight:700;display:flex;align-items:center;justify-content:space-between}
+a.entry .t span{color:var(--pri);font-size:20px;font-weight:400}
+a.entry .d{font-size:12.5px;color:var(--dim);margin-top:6px;line-height:1.55}
+.tip{font-size:12px;color:var(--dim);line-height:1.7;padding:4px 4px 0}
+.foot{text-align:center;font-size:11.5px;color:#9aa3ad;padding:18px 12px 10px;line-height:1.7}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>法院公开信息查询</h1>
+  <div class="sub">两个入口，直接打开最高法官网</div>
+</header>
+
+<main>
+
+  <a class="entry" href="https://zxgk.court.gov.cn/gkw/html/zhzxgk/index.html" target="_blank" rel="noopener">
+    <div class="t">综合查询被执行人<span>›</span></div>
+    <div class="d">全国法院被执行人信息。填姓名/名称，点「查询」后拖滑块过验证。</div>
+  </a>
+
+  <a class="entry" href="https://wenshu.court.gov.cn/" target="_blank" rel="noopener">
+    <div class="t">裁判文书检索<span>›</span></div>
+    <div class="d">中国裁判文书网。需先登录，再输入关键词检索。</div>
+  </a>
+
+  <p class="tip">
+    · 打开后用手机自带截屏保存结果（Android：电源＋音量减；iPhone：音量加＋侧边键，或 Safari 分享 → 标记）。<br>
+    · 关键词无法自动填入——两个站点都不接受网址参数，跨域也读不到对方页面，只能手动输入。
+  </p>
+
+</main>
+
+<div class="foot">仅跳转官网，不抓取、不存储、不上传任何数据</div>
+
+</body>
+</html>
